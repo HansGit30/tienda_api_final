@@ -16,6 +16,3 @@ Route::apiResource('products', ProductController::class);
 Route::apiResource('categories', CategoryController::class);
 Route::apiResource('clients', ClientController::class);
 Route::apiResource('orders', OrderController::class);
-Route::middleware('auth:basic')->get('/user', function (Request $request) {
-    return $request->user();
-});

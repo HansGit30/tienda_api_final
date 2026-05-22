@@ -27,8 +27,9 @@ class StoreProductRequest extends FormRequest
             'description' => 'nullable|string',
             'sku' => 'required|string|max:255',
             'stock' => 'required|numeric',
-            'price' => 'required|integer',
+            'price' => 'required|numeric',
             'is_active' => 'nullable|boolean',
+            'category_id' => 'required|integer|exists:categories,id',
         ];
     }
 }
